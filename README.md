@@ -24,6 +24,16 @@ Trabajo en **Karatex · Colortex** como **System Administrator Jr / IT Support**
 
 ## 🚀 Proyectos públicos
 
+### 🖨️ [Windows Print Audit — Auditoría de impresión](https://github.com/Fabiox176/windows-print-audit)
+
+Desarrollé esta herramienta en **PowerShell 7** para saber cuántos trabajos de impresión registró Windows y en cuántos el controlador informó la cantidad de páginas. Analiza el evento 307 de PrintService, descarta duplicados y omite nombres de usuarios, documentos y equipos en los informes.
+
+- **Panel interactivo** en HTML, CSS y JavaScript con filtros por fecha, cola y disponibilidad del conteo de páginas.
+- **Informes** en HTML, CSV y JSON, con opción de guardar la selección en PDF desde el navegador.
+- **Pruebas automatizadas** en Windows y Ubuntu con GitHub Actions y datos sintéticos.
+
+[**Probar la demo**](https://fabiox176.github.io/windows-print-audit/informe-demo.html) · [Código fuente](https://github.com/Fabiox176/windows-print-audit) · [Versión 1.0.0](https://github.com/Fabiox176/windows-print-audit/releases/tag/v1.0.0) · [Licencia MIT](https://github.com/Fabiox176/windows-print-audit/blob/main/LICENSE)
+
 ### 🔧 [Taller Mecánico — Sistema de Gestión](https://github.com/Fabiox176/Taller-mecanico-titulacion)
 
 Proyecto académico de titulación para gestionar **clientes, servicios, productos, stock, ventas y reportes**.
@@ -46,8 +56,9 @@ Proyecto académico desarrollado en equipo para registrar **accidentes laborales
 
 | Área | Herramientas |
 | --- | --- |
-| Infraestructura y redes | Windows Server, Active Directory, GPO, pfSense, TrueNAS |
+| Infraestructura y redes | Windows Server, Active Directory, GPO, Windows Event Log, pfSense, TrueNAS |
 | Automatización | PowerShell, Python |
+| Integración continua y publicación | GitHub Actions, GitHub Pages |
 | Datos y reportes | SQL Server, Excel, Power BI |
 | Desarrollo de proyectos | Java, PostgreSQL, SQLite, Spring Boot, Thymeleaf, Git y GitHub |
 
