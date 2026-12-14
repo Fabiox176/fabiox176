@@ -18,11 +18,11 @@ Soy **Analista Universitario en Sistemas** y estudiante avanzado de la **Licenci
 
 ## 🖥️ Experiencia actual
 
-- Administración y soporte de **Windows Server y Active Directory**: usuarios, accesos y políticas de grupo (GPO).
-- Diagnóstico de incidencias de **equipos, redes LAN/WAN y servicios IT**.
-- Soporte de **SQL Server y sistemas ERP**, consultas y generación de reportes.
-- Análisis de **logs de Windows y comportamiento de servicios** para investigar fallas.
-- Automatización y procesamiento de información con **PowerShell y Python**.
+- Administro **Windows Server y Active Directory**. Gestiono cuentas, permisos y políticas de grupo (GPO).
+- Brindo **soporte L2/L3** en equipos, redes e impresión. Analizo eventos de Windows y verifico el estado de los servicios para aislar la causa de cada incidente.
+- Escribo consultas en **SQL Server** para investigar inconsistencias de datos y elaborar reportes.
+- Automatizo tareas con **PowerShell y Python** para procesar registros y generar informes reproducibles.
+- Desarrollo **aplicaciones de uso interno** para facilitar la carga y consulta de información.
 
 ## 🚀 Proyectos públicos
 
@@ -56,13 +56,15 @@ Proyecto académico desarrollado en equipo para registrar **accidentes laborales
 
 ## 🛠️ Tecnologías y herramientas
 
-| Área | Herramientas |
+| Área | Tecnologías y herramientas |
 | --- | --- |
-| Infraestructura y redes | Windows Server, Active Directory, GPO, Windows Event Log, pfSense, TrueNAS |
+| Administración de sistemas | Windows Server, Active Directory, GPO, Windows Event Log |
+| Redes y almacenamiento | TCP/IP, DNS, DHCP, pfSense, TrueNAS |
 | Automatización | PowerShell, Python |
+| Datos y reportes | SQL Server, PostgreSQL, SQLite, Excel, Power Query, Power BI |
+| Desarrollo de aplicaciones | Java, Spring Boot, Thymeleaf |
+| Control de versiones | Git, GitHub |
 | Integración continua y publicación | GitHub Actions, GitHub Pages |
-| Datos y reportes | SQL Server, Excel, Power BI |
-| Desarrollo de proyectos | Java, PostgreSQL, SQLite, Spring Boot, Thymeleaf, Git y GitHub |
 
 ## 🎓 Formación y orientación
 
