@@ -24,33 +24,26 @@ Soy **Analista Universitario en Sistemas** y estudiante avanzado de la **Licenci
 - Automatizo tareas con **PowerShell y Python** para procesar registros y generar informes reproducibles.
 - Desarrollo **aplicaciones de uso interno** para facilitar la carga y consulta de información.
 
-## 🚀 Proyectos públicos
+## 🚀 Proyecto destacado · [Windows Print Audit](https://github.com/Fabiox176/windows-print-audit)
 
-### 🖨️ [Windows Print Audit — Auditoría de impresión](https://github.com/Fabiox176/windows-print-audit)
+¿Cuántos trabajos de impresión registró Windows y en cuántos se conoce el número de páginas? Para responderlo, desarrollé una herramienta en **PowerShell 7** que analiza el evento 307 de Windows PrintService, descarta duplicados y distingue los trabajos sin conteo.
 
-Desarrollé esta herramienta en **PowerShell 7** para saber cuántos trabajos de impresión registró Windows y en cuántos el controlador informó la cantidad de páginas. Analiza el evento 307 de PrintService, descarta duplicados y omite nombres de usuarios, documentos y equipos en los informes.
+[**Abrir demo interactiva**](https://fabiox176.github.io/windows-print-audit/informe-demo.html) · [Código fuente](https://github.com/Fabiox176/windows-print-audit) · [Pruebas en GitHub Actions](https://github.com/Fabiox176/windows-print-audit/actions/workflows/test.yml) · [Versión 1.0.0](https://github.com/Fabiox176/windows-print-audit/releases/tag/v1.0.0) · [Licencia MIT](https://github.com/Fabiox176/windows-print-audit/blob/main/LICENSE)
 
-- **Panel interactivo** en HTML, CSS y JavaScript con filtros por fecha, cola y disponibilidad del conteo de páginas.
-- **Informes** en HTML, CSV y JSON, con opción de guardar la selección en PDF desde el navegador.
-- **Pruebas automatizadas** en Windows y Ubuntu con GitHub Actions y datos sintéticos.
+[![Demo de Windows Print Audit con datos ficticios. El panel muestra 44 trabajos válidos, 5 sin conteo y la actividad de 4 colas.](https://raw.githubusercontent.com/Fabiox176/windows-print-audit/main/docs/assets/informe-demo.png)](https://fabiox176.github.io/windows-print-audit/informe-demo.html)
 
-[**Probar la demo**](https://fabiox176.github.io/windows-print-audit/informe-demo.html) · [Código fuente](https://github.com/Fabiox176/windows-print-audit) · [Versión 1.0.0](https://github.com/Fabiox176/windows-print-audit/releases/tag/v1.0.0) · [Licencia MIT](https://github.com/Fabiox176/windows-print-audit/blob/main/LICENSE)
+En la demo, el filtro **«Sin dato»** permite aislar los **5 trabajos sin conteo de páginas** entre los 44 registros válidos. La muestra usa datos ficticios y se puede explorar sin instalar PowerShell.
 
-### 🔧 [Taller Mecánico — Sistema de Gestión](https://github.com/Fabiox176/Taller-mecanico-titulacion)
+- Los informes en **HTML, CSV y JSON** omiten los nombres de usuarios, equipos y documentos.
+- Las pruebas automatizadas en **Windows y Ubuntu** verifican el procesamiento de eventos y la generación de informes.
 
-Proyecto académico de titulación para gestionar **clientes, servicios, productos, stock, ventas y reportes**.
+## 🎓 Proyectos académicos
 
-- **Tecnologías:** Python, SQLite y PyInstaller.
-- **Disponible para consultar:** manuales de usuario y procesos, ejecutable para Windows y base de datos de ejemplo.
-- **Alcance público:** documentación y demostración funcional; el código fuente original no está incluido.
+**[Taller Mecánico](https://github.com/Fabiox176/Taller-mecanico-titulacion) · Python y SQLite**  
+Como proyecto de titulación, desarrollé una aplicación de escritorio para gestionar clientes, servicios, stock y ventas. El repositorio incluye manuales, un ejecutable para Windows y una base de ejemplo. El código fuente original no está publicado.
 
-### 🦺 [Sistema GAL — Gestión de Accidentes Laborales](https://github.com/melb96/SistemaGAL)
-
-Proyecto académico desarrollado en equipo para registrar **accidentes laborales, empleados, motivos y zonas del cuerpo afectadas**.
-
-- **Tecnologías:** Java, PostgreSQL, Swing y JDBC.
-- **Disponible para consultar:** código fuente, modelo de datos y documentación de instalación y uso.
-- **Participación:** integrante del equipo de desarrollo; el repositorio original está alojado en la cuenta de un compañero.
+**[Sistema GAL](https://github.com/melb96/SistemaGAL) · Java, Swing, JDBC y PostgreSQL**  
+Integré el equipo que desarrolló un sistema para registrar accidentes laborales y clasificar las lesiones por zona del cuerpo. El repositorio de un compañero reúne el código fuente, el modelo de datos y la guía de instalación.
 
 ---
 
