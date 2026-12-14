@@ -1,5 +1,5 @@
 <h1 align="center">Fabio Renee Romero</h1>
-<p align="center"><strong>SysAdmin Jr / IT Support · Infraestructura IT · Automatización</strong></p>
+<p align="center"><strong>IT Infrastructure Analyst · System Administration · IT Automation</strong></p>
 <p align="center">
   <img alt="Windows Server" src="https://img.shields.io/badge/Windows%20Server-0078D4?style=flat-square&amp;logo=windows11&amp;logoColor=white" />
   <img alt="Active Directory" src="https://img.shields.io/badge/Active%20Directory-0078D4?style=flat-square&amp;logo=microsoft&amp;logoColor=white" />
@@ -10,9 +10,11 @@
 
 ---
 
-Soy **Analista Universitario en Sistemas** y estudiante avanzado de la **Licenciatura en Sistemas de Información** en la Universidad Nacional de La Rioja (UNLaR), Argentina.
+Trabajo en **Karatex · Colortex** como **System Administrator Jr / IT Support**. Administro servidores Windows y redes en una planta textil y uso **SQL Server** para investigar incidentes del ERP.
 
-Trabajo en **Karatex · Colortex** como **System Administrator Jr / IT Support**, participando en la administración y el soporte de infraestructura IT en entornos productivos. Mi foco está en resolver incidencias, analizar registros y automatizar tareas operativas.
+Desarrollé **Windows Print Audit** en **PowerShell** para analizar los registros de impresión de Windows. La [demo interactiva](https://fabiox176.github.io/windows-print-audit/informe-demo.html) permite filtrar los trabajos sin conteo de páginas y comparar la actividad de distintas colas con datos ficticios.
+
+Soy **Analista Universitario en Sistemas** y estudiante avanzado de la **Licenciatura en Sistemas de Información** en la Universidad Nacional de La Rioja (UNLaR), Argentina.
 
 ## 🖥️ Experiencia actual
 
