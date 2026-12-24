@@ -41,13 +41,13 @@ En la demo, el filtro **«Sin dato»** permite aislar los **5 trabajos sin conte
 
 Quería ver dos cámaras IP desde una PC sin depender del celular. Desarrollé un visor para **Windows x64** con **Python, PySide6 y LibVLC** que permite ver hasta cuatro cámaras o canales de un grabador en la red local.
 
-[**Código fuente**](https://github.com/Fabiox176/nexovision-desktop) · [Guía por fabricante](https://github.com/Fabiox176/nexovision-desktop/blob/main/docs/camaras.md) · [Pruebas en GitHub Actions](https://github.com/Fabiox176/nexovision-desktop/actions/workflows/windows.yml) · [Versión 1.0.0](https://github.com/Fabiox176/nexovision-desktop/releases/tag/v1.0.0) · [Licencia MIT](https://github.com/Fabiox176/nexovision-desktop/blob/main/LICENSE)
+[**Descargar para Windows x64 · v1.0.1**](https://github.com/Fabiox176/nexovision-desktop/releases/tag/v1.0.1) · [Código fuente](https://github.com/Fabiox176/nexovision-desktop) · [Guía por fabricante](https://github.com/Fabiox176/nexovision-desktop/blob/main/docs/camaras.md) · [Licencia MIT](https://github.com/Fabiox176/nexovision-desktop/blob/main/LICENSE)
 
 [![NexoVision Desktop muestra dos señales de video sintéticas en paneles independientes.](https://raw.githubusercontent.com/Fabiox176/nexovision-desktop/main/docs/visor-demo.png)](https://github.com/Fabiox176/nexovision-desktop)
 
 - Cada transmisión **RTSP** se reproduce en un hilo independiente. Se puede pausar o reconectar una cámara mientras las demás siguen en vivo.
 - El visor busca dispositivos mediante **ONVIF** y permite guardar el acceso en el Administrador de credenciales de Windows.
-- En [una ejecución de GitHub Actions](https://github.com/Fabiox176/nexovision-desktop/actions/runs/51469250300) pasaron **66 pruebas automatizadas** en Windows. También se compiló la versión portable y se verificó la reproducción simultánea de dos y cuatro señales sintéticas.
+- En [GitHub Actions](https://github.com/Fabiox176/nexovision-desktop/actions/runs/51492081164) pasaron **70 pruebas automatizadas** en Windows. También se verificaron el arranque de ambos paquetes, la reproducción de dos y cuatro señales sintéticas y la integridad de las descargas públicas.
 
 ## 🎓 Proyectos académicos
 
