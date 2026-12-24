@@ -37,6 +37,18 @@ En la demo, el filtro **«Sin dato»** permite aislar los **5 trabajos sin conte
 - Los informes en **HTML, CSV y JSON** omiten los nombres de usuarios, equipos y documentos.
 - Las pruebas automatizadas en **Windows y Ubuntu** verifican el procesamiento de eventos y la generación de informes.
 
+## 📷 Proyecto destacado · [NexoVision Desktop](https://github.com/Fabiox176/nexovision-desktop)
+
+Quería ver dos cámaras IP desde una PC sin depender del celular. Desarrollé un visor para **Windows x64** con **Python, PySide6 y LibVLC** que permite ver hasta cuatro cámaras o canales de un grabador en la red local.
+
+[**Código fuente**](https://github.com/Fabiox176/nexovision-desktop) · [Guía por fabricante](https://github.com/Fabiox176/nexovision-desktop/blob/main/docs/camaras.md) · [Pruebas en GitHub Actions](https://github.com/Fabiox176/nexovision-desktop/actions/workflows/windows.yml) · [Versión 1.0.0](https://github.com/Fabiox176/nexovision-desktop/releases/tag/v1.0.0) · [Licencia MIT](https://github.com/Fabiox176/nexovision-desktop/blob/main/LICENSE)
+
+[![NexoVision Desktop muestra dos señales de video sintéticas en paneles independientes.](https://raw.githubusercontent.com/Fabiox176/nexovision-desktop/main/docs/visor-demo.png)](https://github.com/Fabiox176/nexovision-desktop)
+
+- Cada transmisión **RTSP** se reproduce en un hilo independiente. Se puede pausar o reconectar una cámara mientras las demás siguen en vivo.
+- El visor busca dispositivos mediante **ONVIF** y permite guardar el acceso en el Administrador de credenciales de Windows.
+- En [una ejecución de GitHub Actions](https://github.com/Fabiox176/nexovision-desktop/actions/runs/51469250300) pasaron **66 pruebas automatizadas** en Windows. También se compiló la versión portable y se verificó la reproducción simultánea de dos y cuatro señales sintéticas.
+
 ## 🎓 Proyectos académicos
 
 **[Taller Mecánico](https://github.com/Fabiox176/Taller-mecanico-titulacion) · Python y SQLite**  
